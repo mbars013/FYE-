@@ -6,6 +6,5 @@
 ### [Bio Lab](BioLab.md)
 ### [Drawing](Drawing.md)
 ### [English 101](English101.md)
-### [FYE](FYE.md)
 ### [Finding Your Voice](FindingYourVoice.md)
         
